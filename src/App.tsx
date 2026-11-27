@@ -1,4 +1,12 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from "react";
+import {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type FormEvent,
+  type ReactNode,
+} from "react";
 
 type Plan = {
   id: string;
@@ -134,7 +142,7 @@ const FAQS = [
   },
 ];
 
-const ICONS: Record<string, JSX.Element> = {
+const ICONS: Record<string, ReactNode> = {
   board: (
     <svg viewBox="0 0 24 24" aria-hidden="true">
       <rect x="3" y="4" width="5.5" height="16" rx="1.6" />
