@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { createApp } from "../server/app.js";
 
 async function withServer(run) {
-  const server = createApp().listen(0, "127.0.0.1");
+  const server = createApp().listen(0);
   await new Promise((resolve) => server.once("listening", resolve));
   const { port } = server.address();
   try {
