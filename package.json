@@ -1,0 +1,17 @@
+{
+  "name": "orbe-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Site do Orbe — plataforma de gestão de projetos para equipes pequenas.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/"
+  }
+}
